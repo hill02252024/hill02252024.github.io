@@ -22,10 +22,8 @@
   <meta name="twitter:description" content="AES-GCM encryption in your browser. The secret lives in the link — no server, nothing stored." />
   <meta name="twitter:image" content="https://todays-tasks.com/assets/1.jpg" />
 
-  <meta name="google-adsense-account" content="ca-pub-7165265186193287" />
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
 
   <link rel="stylesheet" href="/style.css" />
   <link rel="stylesheet" href="/tools/tools.css" />
@@ -152,8 +150,6 @@
 
 <script>
 document.getElementById("yr").textContent = new Date().getFullYear();
-(adsbygoogle = window.adsbygoogle || []).push({});
-(adsbygoogle = window.adsbygoogle || []).push({});
 
 // ===== client-side crypto (AES-GCM, all in the browser) =====
 function b64(buf){var b="",a=new Uint8Array(buf);for(var i=0;i<a.length;i++)b+=String.fromCharCode(a[i]);return btoa(b).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
