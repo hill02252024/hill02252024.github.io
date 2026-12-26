@@ -1033,7 +1033,7 @@
 
     @media(max-width:480px){
       .featured-card .fc-ctas{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
-      .featured-card .fc-cta{width:100%;min-width:0;flex:0 1 auto;box-sizing:border-box}
+      .featured-card .fc-cta{width:100%;min-width:0;min-height:44px;flex:0 1 auto;box-sizing:border-box}
     }
   </style>
 </head>
@@ -1054,17 +1054,17 @@
       <p class="bio">Canonical app data: <a href="/apps/catalog.json">JSON catalogue</a> · <a href="/llms.txt">plain-text app index for search and answer engines</a>.</p>
     </section>
 
-    <section class="cross-promo" aria-labelledby="bead-shop-promo">
-      <p class="cp-title" id="bead-shop-promo">New: Bead Shop — a creative break, bead by bead</p>
-      <p class="cp-sub">Try 100 bead-art levels, play offline, collect finished pieces, and grow a cozy little shop. Free on Android.</p>
-      <a href="/beadshop/">See screenshots and download on Google Play →</a>
+    <section class="cross-promo" aria-labelledby="hk-apps-promo">
+      <p class="cp-title" id="hk-apps-promo">Featured for Hong Kong: 九巴通 + 香港天氣通</p>
+      <p class="cp-sub">Live bus arrivals, typhoon signals and rain warnings, with Android and iOS store links and Traditional Chinese guides.</p>
+      <a href="/zh-hk/">Explore the Hong Kong apps →</a>
     </section>
 
-    <!-- ===== FEATURED APPS — Top 5 by score ===== -->
+    <!-- ===== FEATURED APPS — daily life ===== -->
     <section class="featured-section" aria-labelledby="featured-title">
       <div class="featured-head">
-        <h2 id="featured-title">Featured Finance Apps</h2>
-        <p class="sub">A quick starting point for budgeting, mortgage planning, paychecks and investing tools.</p>
+        <h2 id="featured-title">Featured apps for daily life</h2>
+        <p class="sub">Start with live Hong Kong travel and weather information, or plan time across cities.</p>
         <div class="social-proof" role="group" aria-label="App qualities">
           <span class="sp-pill">📱 44 App Profiles</span>
           <span class="sp-pill">↗ Store links shown per app</span>
@@ -1074,91 +1074,55 @@
 
       <div class="featured-grid">
 
-        <!-- #1 — WealthMind (only app with live Play Store link) -->
         <article class="featured-card">
-          <span class="fc-badge">⭐ Most Popular</span>
           <div class="fc-head">
-            <img class="fc-icon" src="/assets/apps/wealthmind.png" alt="WealthMind icon" width="64" height="64" loading="lazy" decoding="async" />
-            <div><h3>WealthMind</h3><p class="fc-prop">Private budgeting, net worth &amp; FIRE planner</p></div>
+            <img class="fc-icon" src="/assets/apps/hkbus.png" alt="九巴通 長者版 icon" width="64" height="64" loading="lazy" decoding="async" />
+            <div><h3>九巴通 — 長者版</h3><p class="fc-prop">Live Hong Kong bus arrivals, made easier to read</p></div>
           </div>
           <ul class="fc-list">
-            <li>Envelope budgets + net worth tracker</li>
-            <li>On-device AI Advisor — never uploaded</li>
-            <li>AES-256 encrypted backups</li>
+            <li>Live KMB, Citybus, minibus &amp; MTR Bus arrivals</li>
+            <li>Large type, big buttons &amp; spoken times</li>
+            <li>Android &amp; iOS</li>
           </ul>
           <div class="fc-ctas">
-            <a class="fc-cta fc-cta--play" href="https://play.google.com/store/apps/details?id=com.hillapp.wealthmind&pcampaignid=web_share" aria-label="Get WealthMind on Google Play">▶ Google Play</a>
+            <a class="fc-cta fc-cta--play" href="https://play.google.com/store/apps/details?id=com.hkwww.kmb_app&pcampaignid=web_share" rel="noopener" aria-label="Get 九巴通 長者版 on Google Play">▶ Google Play</a>
+            <a class="fc-cta fc-cta--apple" href="https://apps.apple.com/app/id6778859452" rel="noopener" aria-label="Get 九巴通 長者版 on the App Store"> App Store</a>
           </div>
+          <a class="fc-web" href="/apps/hk-bus-elderly/">Features, privacy and store links →</a>
         </article>
 
-        <!-- #2 — Mortgage & Loan Calculator -->
         <article class="featured-card">
           <div class="fc-head">
-            <img class="fc-icon" src="/assets/apps/mortgage.png" alt="Mortgage & Loan Calculator icon" width="64" height="64" loading="lazy" decoding="async" />
-            <div><h3>Mortgage & Loan Calculator</h3><p class="fc-prop">U.S. mortgage math, no lender funnel</p></div>
+            <img class="fc-icon" src="/assets/apps/hkweather.png" alt="香港天氣通 HK Weather icon" width="64" height="64" loading="lazy" decoding="async" />
+            <div><h3>香港天氣通 · HK Weather</h3><p class="fc-prop">Hong Kong forecasts and weather warnings</p></div>
           </div>
           <ul class="fc-list">
-            <li>Full PITI + PMI/MIP</li>
-            <li>FHA, VA, USDA scenarios + refinance break-even</li>
-            <li>DTI affordability check</li>
+            <li>Typhoon signals &amp; rainstorm warnings</li>
+            <li>Nine-day and hourly forecasts</li>
+            <li>Android &amp; iOS</li>
           </ul>
           <div class="fc-ctas">
-            <a class="fc-cta fc-cta--play" href="https://play.google.com/store/apps/details?id=com.hillapp.mortgage_calc&pcampaignid=web_share" rel="noopener" aria-label="Get Mortgage & Loan Calculator on Google Play">▶ Google Play</a>
-            <a class="fc-cta fc-cta--apple" href="https://apps.apple.com/app/id6784543282" rel="noopener" aria-label="Get Mortgage & Loan Calculator on the App Store"> App Store</a>
+            <a class="fc-cta fc-cta--play" href="https://play.google.com/store/apps/details?id=com.hkwww.www&pcampaignid=web_share" rel="noopener" aria-label="Get 香港天氣通 HK Weather on Google Play">▶ Google Play</a>
+            <a class="fc-cta fc-cta--apple" href="https://apps.apple.com/app/id6779145047" rel="noopener" aria-label="Get 香港天氣通 HK Weather on the App Store"> App Store</a>
           </div>
-          <a class="fc-web" href="/tools/mortgage-calculator/">Also available as web tool →</a>
+          <a class="fc-web" href="/apps/hk-weather/">Features, privacy and store links →</a>
         </article>
 
-        <!-- #3 — Take-Home -->
         <article class="featured-card">
           <div class="fc-head">
-            <img class="fc-icon" src="/assets/apps/takehome.png" alt="Paycheck Calculator icon" width="64" height="64" loading="lazy" decoding="async" />
-            <div><h3>Paycheck Calculator</h3><p class="fc-prop">U.S. paycheck math, side-by-side scenarios</p></div>
+            <img class="fc-icon" src="/assets/apps/worldclock.png" alt="World Clock icon" width="64" height="64" loading="lazy" decoding="async" />
+            <div><h3>World Clock</h3><p class="fc-prop">Multi-city time and meeting planning</p></div>
           </div>
           <ul class="fc-list">
-            <li>50 states + 11 major city wage taxes</li>
-            <li>2025 IRS percentage-method tables</li>
-            <li>What-If sliders: raise / 401(k) / bonus</li>
+            <li>Multi-city clocks with DST handling</li>
+            <li>Meeting overlap planner &amp; home-screen widget</li>
+            <li>Android &amp; iOS</li>
           </ul>
           <div class="fc-ctas">
-            <a class="fc-cta fc-cta--play" href="https://play.google.com/store/apps/details?id=com.hillapp.takehome&pcampaignid=web_share" rel="noopener" aria-label="Get Paycheck Calculator on Google Play">▶ Google Play</a>
+            <a class="fc-cta fc-cta--play" href="https://play.google.com/store/apps/details?id=com.hillapp.worldclock&pcampaignid=web_share" rel="noopener" aria-label="Get World Clock on Google Play">▶ Google Play</a>
+            <a class="fc-cta fc-cta--apple" href="https://apps.apple.com/app/id6780769463" rel="noopener" aria-label="Get World Clock on the App Store"> App Store</a>
           </div>
-          <a class="fc-web" href="/tools/salary-calculator/">Also available as web tool →</a>
-        </article>
-
-        <!-- #4 — Dividend Calculator & ETF SIP -->
-        <article class="featured-card">
-          <div class="fc-head">
-            <img class="fc-icon" src="/assets/apps/investment.png" alt="Dividend Calculator & ETF SIP icon" width="64" height="64" loading="lazy" decoding="async" />
-            <div><h3>Dividend Calculator & ETF SIP</h3><p class="fc-prop">Compound interest, projected growth</p></div>
-          </div>
-          <ul class="fc-list">
-            <li>Monthly contribution model</li>
-            <li>Inflation-adjusted preview</li>
-            <li>Save and compare scenarios</li>
-          </ul>
-          <div class="fc-ctas">
-            <a class="fc-cta fc-cta--play" href="https://play.google.com/store/apps/details?id=com.investcalc.dividend&pcampaignid=web_share" rel="noopener" aria-label="Get Dividend Calculator & ETF SIP on Google Play">▶ Google Play</a>
-            <a class="fc-cta fc-cta--apple" href="https://apps.apple.com/app/id6780795770" rel="noopener" aria-label="Get Dividend Calculator & ETF SIP on the App Store"> App Store</a>
-          </div>
-          <a class="fc-web" href="/tools/investment-calculator/">Also available as web tool →</a>
-        </article>
-
-        <!-- #5 — Credit Card Payoff Plan -->
-        <article class="featured-card">
-          <div class="fc-head">
-            <img class="fc-icon" src="/assets/apps/debtfree.png" alt="Credit Card Payoff Plan icon" width="64" height="64" loading="lazy" decoding="async" />
-            <div><h3>Credit Card Payoff Plan</h3><p class="fc-prop">See your debt-free date in seconds</p></div>
-          </div>
-          <ul class="fc-list">
-            <li>Avalanche vs snowball comparison</li>
-            <li>Multi-card payoff timeline</li>
-            <li>Extra-payment what-if</li>
-          </ul>
-          <div class="fc-ctas">
-            <a class="fc-cta fc-cta--play" href="https://play.google.com/store/apps/details?id=com.hillapp.debt_free_plan&pcampaignid=web_share" rel="noopener" aria-label="Get Credit Card Payoff Plan on Google Play">▶ Google Play</a>
-          </div>
-          <a class="fc-web" href="/tools/debt-calculator/">Also available as web tool →</a>
+          <a class="fc-web" href="/apps/world-clock/">Features, privacy and store links →</a>
         </article>
 
       </div>
